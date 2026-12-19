@@ -1,6 +1,6 @@
 # L 83 og Grundlovens § 77
 
-### To rapporter, der gennemgår det grundlovsbrud, som Medieombudsmandsloven L 83 udgør – om lovgivning, der flytter ansvaret for ordene fra domstolene til en ny myndighed, og konsekvenserne for danske borgere, som loven presser landet imod totalitære forhold.
+### To rapporter, der gennemgår det grundlovsbrud, som Medieombudsmandsloven L 83 udgør – om lovgivning, der flytter ansvaret for ytringer fra domstolene til en ny myndighed, og konsekvenserne for danske borgere, som loven presser landet imod totalitære forhold.
 
 <p align="center">
   <em>Loven er vedtaget af Folketinget den 18. december 2026 og træder i kraft den 1. januar 2027.<br />Rapporterne i dette repository er debat- og kildemateriale om lovens forhold til Grundlovens § 77.</em>
